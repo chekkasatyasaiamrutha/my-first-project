@@ -1,9 +1,9 @@
-# My First Project
+# My First Python Project
 
-This is my first GitHub repository.
+This is my first Python project uploaded to GitHub.
 
-## Technologies Used
-- Python
+## File Description
+- hello.py : Prints a welcome message
 
-## Author
-- Chekka Satya Sai Amrutha
+## Output
+Hello, this is my first GitHub Python project
